@@ -9,3 +9,5 @@ B = 	Chat window (Display sender and chat history)
 C =	Function bar (information and functions about the current chat)
 
 D=	Message field
+
+
