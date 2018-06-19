@@ -31,6 +31,6 @@ In addition to these three key applications, there are several additional applic
 
 
 
-The following illustration schematically shows the relationships between the key and additional applications.
+****The following illustration schematically shows the relationships between the key and additional applications****.
 
 ![](https://github.com/MASAICommunity/MASAI-concierge-iOS-app/blob/master/Architecture/Architecture_Abb_1.png)
