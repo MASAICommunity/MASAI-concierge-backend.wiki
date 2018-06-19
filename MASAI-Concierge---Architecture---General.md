@@ -36,6 +36,25 @@ In addition to these three key applications, there are several additional applic
 ![](https://github.com/MASAICommunity/MASAI-concierge-iOS-app/blob/master/Architecture/Architecture_Abb_1.png)
 
 In the illustration, the key applications are marked in blue and the additional applications or services orange.
+### 1.2.4 Additional services
+These additional services and applications fulfill core and basic tasks of the overall system and are essential components of the application.
+
+a)	**MongoDB:** highly scalable NoSQL database for RocketChat.
+All customer communication (chats, attachments, files, etc.) is stored within MongoDB.
+
+b)	**Amazon AWS services**
+1.	**DynamoDB**: DynamoDB is a NoSQL database, provided by Amazon, and promises almost endless scaling. DynamoDB is used by Travelfolder as a database for storing customer preferences and bookings.
+2.	**Lambda und API**: The server less technologies of Amazon AWS form the basis for the backend of the Travelfolder application.
+3.	**SES**: The email recipient of Amazon serves as an email inbox for communication via email, especially for processing incoming invoices.
+
+
+c)	**Auth0**: Auth0's third party authentication solution is used by Travelfolder and mobile applications for user authentication.
+
+d)	**Traxo**: Third party provider Traxo allows automatic mail-based processing of sub-structured invoices in the form of images, text and PDFs
+
+e)	**Watson**: The AI-based chat bot solution created by IBM has been integrated into RocketChat to provide automatic response templates.
+
+f)	**Google Maps API**: The Google Inc. Maps API offers the possibility to query hotel information via HTTP Rest and thus show the client a large selection of hotels in his area.
 
 
 
